@@ -1,0 +1,4 @@
+interface:
+  display_name: "图书带货爆款视频拆解+套用方案｜孙三野"
+  short_description: "孙三野的图书带货视频拆解技能：拆结构+判断能否套用+出定制脚本，自动区分投流素材与达人带货两套标准"
+  default_prompt: "使用 $book-video-deconstruct 拆解这条图书带货视频，并评估结构能否套用在我在操盘的书上，给出带页码证据的套用评估和可拍脚本骨架。"
